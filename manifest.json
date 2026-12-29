@@ -1,0 +1,29 @@
+{
+  "name": "ShopManager by Apnasuhil v8.0 Simple (Marg / Tally ERP)",
+  "short_name": "ShopManager",
+  "description": "Easy Windows-style Activation Key (XXXXX-XXXXX-XXXXX-XXXXX) + Fixed Native HMAC-SHA256 PIN Hashing + Complete Shop ERP (Billing, GST, CSC, Repair, Kharcha, Attendance, Payments, Client Portal).",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#cfe5df",
+  "theme_color": "#004e5e",
+  "icons": [
+    {
+      "src": "./logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./logo-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

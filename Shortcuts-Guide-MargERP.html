@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ShopManager v8.0 — Marg ERP Shortcut Menu Key List (Printable A4)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 14px;
+      background: #cfe5df;
+      font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+      color: #0b1f24;
+    }
+    .sheet {
+      max-width: 210mm;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 2px solid #003642;
+      padding: 12px 14px;
+    }
+    .hdr {
+      background: #004e5e;
+      color: #ffeb3b;
+      padding: 10px 12px;
+      border-bottom: 3px solid #ffeb3b;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .hdr h1 { margin: 0; font-size: 18px; letter-spacing: 0.4px; }
+    .hdr p { margin: 2px 0 0; font-size: 11px; color: #e6fffb; }
+    .print-btn {
+      background: #ffeb3b; color: #003642; border: 1.5px solid #000;
+      padding: 6px 12px; font-weight: 700; font-size: 12px; cursor: pointer;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+    h2 {
+      background: #0b5563; color: #fff; font-size: 12px; margin: 0 0 0;
+      padding: 4px 8px; text-transform: uppercase; letter-spacing: 0.3px;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 11.2px; }
+    th, td { border: 1px solid #59858f; padding: 4px 6px; vertical-align: top; }
+    th { background: #e3ece9; text-align: left; font-size: 10.5px; }
+    tr:nth-child(even) td { background: #f2f9f7; }
+    kbd {
+      background: #fff59d; border: 1px solid #003642; color: #000;
+      padding: 1px 5px; font-family: Consolas, monospace; font-weight: 700; font-size: 10.5px;
+      white-space: nowrap;
+    }
+    .full { grid-column: 1 / -1; }
+    .note {
+      margin-top: 10px; padding: 7px 10px;
+      background: #fffde7; border: 1.5px solid #0b5563; font-size: 11px; line-height: 1.45;
+    }
+    .ftr {
+      text-align: center; font-size: 10px; color: #334155; margin-top: 8px;
+      border-top: 1px dashed #6b969e; padding-top: 6px;
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .sheet { border: 1.5px solid #000; max-width: 100%; }
+      .print-btn { display: none !important; }
+      @page { size: A4; margin: 8mm; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="hdr">
+      <div>
+        <h1>ShopManager v8.0 — Marg ERP Shortcut Menu Key List</h1>
+        <p>Print karke counter / monitor ke paas rakh lein — staff 2 din me fast billing seekh jayega!</p>
+      </div>
+      <button class="print-btn" onclick="window.print()">🖨 Print A4 Sheet</button>
+    </div>
+
+    <div class="grid">
+      <div>
+        <h2>1. Main Function Keys (F1 – F12)</h2>
+        <table>
+          <tr><th style="width:32%">Key</th><th>Kaam (Action)</th></tr>
+          <tr><td><kbd>F1</kbd></td><td>Shortcut Guide popup kholein</td></tr>
+          <tr><td><kbd>F2</kbd></td><td>Sale Bill kholein / Barcode &amp; Item search focus</td></tr>
+          <tr><td><kbd>F3</kbd></td><td>Naya Item Master banayein (Item Create)</td></tr>
+          <tr><td><kbd>F4</kbd></td><td>UPI QR Pay / Payment Receive kholein</td></tr>
+          <tr><td><kbd>Shift+F4</kbd></td><td>Online Payments Log (PhonePe/GPay/Paytm)</td></tr>
+          <tr><td><kbd>F5</kbd></td><td>History &amp; Modify / Old Sale Bills</td></tr>
+          <tr><td><kbd>F6</kbd></td><td>Customer Udhaar Ledger / Accounts</td></tr>
+          <tr><td><kbd>F7</kbd></td><td>CSC / Sahaj Jansewa / Online Form module</td></tr>
+          <tr><td><kbd>F8</kbd></td><td>Service / Repair Jobs module</td></tr>
+          <tr><td><kbd>F9</kbd></td><td>Built-in Pop-up Calculator (Copy / Bill Disc / Paid)</td></tr>
+          <tr><td><kbd>Shift+F9</kbd></td><td>Daily Kharcha (Expenses) tab</td></tr>
+          <tr><td><kbd>F10</kbd></td><td>Sale Bill me: Save Bill | Baaki tab me: Day-Close Tally</td></tr>
+          <tr><td><kbd>Shift+F11</kbd></td><td>Admin Control Center (Sirf Owner/Admin)</td></tr>
+          <tr><td><kbd>F12</kbd></td><td>Quick Go-To Command Menu (type karke kisi bhi screen par jayein)</td></tr>
+          <tr><td><kbd>Shift+F12</kbd></td><td>Software License / Product Key window</td></tr>
+        </table>
+      </div>
+
+      <div>
+        <h2>2. Alt Keys (Fast Screen Switch)</h2>
+        <table>
+          <tr><th style="width:32%">Key</th><th>Kaam (Action)</th></tr>
+          <tr><td><kbd>Alt+N</kbd></td><td>New Sale Bill (Billing Screen)</td></tr>
+          <tr><td><kbd>Alt+P</kbd></td><td>Purchase / Stock IN entry</td></tr>
+          <tr><td><kbd>Alt+I</kbd></td><td>Inventory / Stock List</td></tr>
+          <tr><td><kbd>Alt+M</kbd></td><td>Modify / View Sale Bills (History)</td></tr>
+          <tr><td><kbd>Alt+L</kbd></td><td>Customer Ledger (Udhaar / Jama)</td></tr>
+          <tr><td><kbd>Alt+S</kbd></td><td>Universal Multi-Finder (IMEI / Bill / CSC / Job)</td></tr>
+          <tr><td><kbd>Alt+C</kbd></td><td>CSC / Online Form Works</td></tr>
+          <tr><td><kbd>Alt+R</kbd></td><td>Held / Draft Bills wapas kholein (Recall)</td></tr>
+          <tr><td><kbd>Alt+Shift+R</kbd></td><td>Current Sale Bill Hold karein</td></tr>
+          <tr><td><kbd>Alt+Q</kbd></td><td>Saved Quotations / Estimates dekhein</td></tr>
+          <tr><td><kbd>Alt+G</kbd></td><td>GST Suite (GSTR-1 / 3B / HSN — Owner only)</td></tr>
+          <tr><td><kbd>Alt+E</kbd></td><td>Daily Kharcha (Expenses)</td></tr>
+          <tr><td><kbd>Alt+A</kbd></td><td>Attendance &amp; GPS Selfie Punch</td></tr>
+          <tr><td><kbd>Alt+B</kbd></td><td>Barcode / QR Label Stickers</td></tr>
+          <tr><td><kbd>Alt+D</kbd></td><td>Dashboard / Home screen</td></tr>
+          <tr><td><kbd>Alt+K</kbd></td><td>Software License / 6-Month Free Trial / Annual Key (Shopkeeper &amp; Admin only)</td></tr>
+          <tr><td><kbd>Alt+T</kbd></td><td>Marg Classic ↔ Tally ERP ↔ Modern UI Theme badlein</td></tr>
+          <tr><td><kbd>Alt+X</kbd></td><td>Logout</td></tr>
+        </table>
+      </div>
+
+      <div>
+        <h2>3. Ctrl Keys (Fast Actions)</h2>
+        <table>
+          <tr><th style="width:32%">Key</th><th>Kaam (Action)</th></tr>
+          <tr><td><kbd>Ctrl+S</kbd></td><td>Sale Bill Save &amp; Print/PDF</td></tr>
+          <tr><td><kbd>Ctrl+Enter</kbd></td><td>Sale Bill Save &amp; Print/PDF (2nd option)</td></tr>
+          <tr><td><kbd>Ctrl+F</kbd></td><td>Active screen ke Search box par cursor</td></tr>
+          <tr><td><kbd>Ctrl+H</kbd></td><td>Current Sale Bill Hold (Draft me rakhein)</td></tr>
+          <tr><td><kbd>Ctrl+D</kbd></td><td>Preview Quotation / Estimate</td></tr>
+          <tr><td><kbd>Ctrl+P</kbd></td><td>Receipt Modal ya Stock List Print karein</td></tr>
+          <tr><td><kbd>Ctrl+Shift+P</kbd></td><td>Last Sale Bill turant Reprint karein</td></tr>
+          <tr><td><kbd>Ctrl+W</kbd></td><td>Sale Save (Installed App/PWA window me best; normal tab me F10/Ctrl+S use karein)</td></tr>
+        </table>
+      </div>
+
+      <div>
+        <h2>4. Billing Grid &amp; Search Keys</h2>
+        <table>
+          <tr><th style="width:32%">Key</th><th>Kaam (Action)</th></tr>
+          <tr><td><kbd>↓</kbd> / <kbd>↑</kbd></td><td>Item Search list aur Cart rows me upar-neeche jayein</td></tr>
+          <tr><td><kbd>Enter</kbd></td><td>Search item bill me add / agle box (Qty → Rate → Free → Dis%) par jump</td></tr>
+          <tr><td><kbd>Insert</kbd></td><td>Sidha Barcode scan box par cursor</td></tr>
+          <tr><td><kbd>End</kbd></td><td>Sidha Payment Mode box par jump</td></tr>
+          <tr><td><kbd>Shift+Del</kbd></td><td>Selected Cart item row delete karein</td></tr>
+          <tr><td><kbd>Esc</kbd></td><td>Open Menu / Dropdown / Popup band karein, ya Home jayein</td></tr>
+        </table>
+      </div>
+
+      <div class="full">
+        <h2>5. Top Menu Bar (Mouse / Touch Reference)</h2>
+        <table>
+          <tr>
+            <th>Menu</th><th>Iske andar kya milta hai</th>
+          </tr>
+          <tr><td><strong>Masters</strong></td><td>New Item (F3), Stock List (Alt+I), Customer Directory, Supplier Payable, Repair Vendors, Labels (Alt+B), Shop &amp; CSC Categories</td></tr>
+          <tr><td><strong>Transactions</strong></td><td>Sale Bill (F2), Purchase/Stock IN (Alt+P), Modify Bills (F5), Held Bills (Alt+R), Quotations (Alt+Q), Sale Return/CN, Purchase Return/DN, Finance/EMI</td></tr>
+          <tr><td><strong>Accounts</strong></td><td>Customer Udhaar (F6), Receive QR/UPI (F4), Online Payments (Shift+F4), Kharcha (Alt+E), Day-Close Tally (F10), Bank &amp; Drawings, P&amp;L</td></tr>
+          <tr><td><strong>CSC / Repair</strong></td><td>CSC/Sahaj Forms (F7), CSC Wallets &amp; AEPS, Client Requests, Docs Vault, Service/Repair (F8), Attendance/GPS (Alt+A)</td></tr>
+          <tr><td><strong>Reports / GST</strong></td><td>Unified Day Book, Shortage PO Order, Stock Aging, Multi-Finder (Alt+S), GST Suite GSTR-1/3B/HSN (Alt+G), Staff Summary, Reprint</td></tr>
+          <tr><td><strong>Utilities</strong></td><td>Calculator (F9), Quick Go-To (F12), Shortcuts Guide (F1), Printable Sheet, License / Product Key (Alt+K), Theme Toggle (Alt+T), Admin, Logout</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="note">
+      <strong>Software License Quick Note:</strong> Naye setup par <strong>6-Month Free Trial (180 din)</strong> auto-start hota hai. Trial ya 1-Year license khatam hone par <strong>Alt+K</strong> dabayein → apna <strong>Install ID</strong> Developer ko WhatsApp karein → Annual Fee <strong>₹1,500/year</strong> (Coupon <strong>APNA100</strong> se <strong>₹100 OFF = ₹1,400/year</strong>) pay karke <strong>Product Key (AS7.xxx.yyy)</strong> paste karke 1-Year activate karein!
+    </div>
+    <div class="ftr">ShopManager by Apnasuhil v8.0 — Developed by Suhil Kumar (ApnaSuhil Digital Point)</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,792 @@
+/* ShopManager v6.8 — Marg ERP Classic Desktop Skin */
+body.marg-theme {
+  --marg-hdr: #004e5e;
+  --marg-hdr-dark: #003642;
+  --marg-bar: #e3ece9;
+  --marg-canvas: #cfe5df;
+  --marg-panel: #f5fbf9;
+  --marg-border: #1e5b68;
+  --marg-thead: #0b5563;
+  --marg-zebra: #ebf6f3;
+  --marg-focus: #fff59d;
+  --marg-focus-txt: #000000;
+  --marg-gold: #ffeb3b;
+  --marg-ok: #0a6e38;
+  --marg-err: #b00020;
+
+  background:
+    linear-gradient(0deg, rgba(15, 76, 92, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 76, 92, 0.04) 1px, transparent 1px),
+    var(--marg-canvas) !important;
+  background-size: 20px 20px !important;
+  font-family: Tahoma, "Segoe UI", Arial, sans-serif !important;
+  font-size: 13px !important;
+  color: #0b1f24 !important;
+  padding-bottom: 108px !important;
+}
+
+/* Header Bar */
+body.marg-theme .topbar {
+  background: linear-gradient(180deg, #0c6375 0%, var(--marg-hdr) 60%, var(--marg-hdr-dark) 100%) !important;
+  border-bottom: 2px solid var(--marg-gold) !important;
+  padding: 5px 10px !important;
+  box-shadow: none !important;
+}
+body.marg-theme #topShopName {
+  color: var(--marg-gold) !important;
+  font-size: 0.98rem !important;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+body.marg-theme .top-btn {
+  border-radius: 2px !important;
+  min-height: 26px !important;
+  padding: 2px 7px !important;
+  font-size: 0.72rem !important;
+  font-weight: 700 !important;
+  border: 1px solid rgba(255,255,255,0.45) !important;
+}
+
+/* Classic Top Menu Bar */
+.marg-menubar {
+  display: none;
+  background: var(--marg-bar, #e3ece9);
+  border-bottom: 1px solid #1e5b68;
+  padding: 0 6px;
+  position: sticky;
+  top: 48px;
+  z-index: 1018;
+  user-select: none;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0;
+  font-family: Tahoma, Arial, sans-serif;
+}
+body.marg-theme .marg-menubar { display: flex; }
+.marg-menu-item { position: relative; }
+.marg-menu-btn {
+  background: transparent;
+  border: none;
+  border-right: 1px solid #c5d4d0;
+  padding: 5px 10px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #0b2d35;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.marg-menu-btn:hover,
+.marg-menu-item.open > .marg-menu-btn {
+  background: #0b5563;
+  color: #ffeb3b;
+}
+.marg-menu-btn u { text-decoration: underline; }
+.marg-dropdown {
+  display: none;
+  position: absolute;
+  left: 0;
+  top: 100%;
+  min-width: 230px;
+  background: #f8fcfb;
+  border: 1.5px solid #0b5563;
+  box-shadow: 3px 3px 0 rgba(0, 54, 66, 0.22);
+  z-index: 1060;
+  padding: 2px 0;
+}
+.marg-menu-item.open > .marg-dropdown { display: block; }
+.marg-dd-item {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #e1ece8;
+  padding: 5px 10px;
+  font-size: 0.76rem;
+  color: #0b1f24;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  cursor: pointer;
+}
+.marg-dd-item:last-child { border-bottom: none; }
+.marg-dd-item:hover, .marg-dd-item:focus {
+  background: #fff59d;
+  color: #000;
+  font-weight: 700;
+  outline: none;
+}
+.marg-dd-key {
+  font-size: 0.67rem;
+  font-family: Consolas, monospace;
+  color: #0b5563;
+  background: #dcebe7;
+  padding: 1px 4px;
+  border: 1px solid #9ab8b2;
+  margin-left: 8px;
+  white-space: nowrap;
+}
+.marg-dd-sep { height: 2px; background: #b8ccc7; margin: 2px 0; }
+.marg-fy-pill {
+  margin-left: auto;
+  padding: 2px 8px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  font-family: Consolas, monospace;
+  color: #003642;
+  white-space: nowrap;
+}
+
+/* Desktop Main Container with Right Dock room */
+body.marg-theme #mainApp .container {
+  max-width: 100% !important;
+  padding: 8px 10px !important;
+}
+@media (min-width: 1200px) {
+  body.marg-theme.marg-dock-open #mainApp .container {
+    padding-right: 132px !important;
+  }
+}
+
+/* Compact Desktop Pill Nav */
+@media (min-width: 768px) {
+  body.marg-theme .desk-nav-wrap {
+    padding: 2px 4px !important;
+    border-radius: 0 !important;
+    border: 1px solid var(--marg-border) !important;
+    background: #eef6f4 !important;
+    box-shadow: none !important;
+    margin-bottom: 6px !important;
+  }
+  body.marg-theme .desk-nav-wrap .nav-link {
+    border-radius: 2px !important;
+    padding: 3px 8px !important;
+    font-size: 0.73rem !important;
+    border: 1px solid #b5ccc7;
+    background: #fff;
+    color: #0b2d35;
+  }
+  body.marg-theme .desk-nav-wrap .nav-link.active {
+    background: var(--marg-hdr) !important;
+    color: var(--marg-gold) !important;
+    border-color: var(--marg-hdr-dark) !important;
+  }
+}
+
+/* Cards & Panels -> Boxy Classic Desktop Frames */
+body.marg-theme .panel-card,
+body.marg-theme .stat-card,
+body.marg-theme .finder-card,
+body.marg-theme .modal-content {
+  border-radius: 2px !important;
+  border: 1.5px solid var(--marg-border) !important;
+  background: var(--marg-panel) !important;
+  box-shadow: none !important;
+}
+body.marg-theme .stat-card {
+  padding: 7px 9px !important;
+  background: #ffffff !important;
+  border-top: 3px solid var(--marg-thead) !important;
+}
+body.marg-theme .panel-card { padding: 10px !important; }
+body.marg-theme .modal-header {
+  border-radius: 0 !important;
+  background: var(--marg-hdr) !important;
+  color: var(--marg-gold) !important;
+  border-bottom: 1.5px solid var(--marg-gold) !important;
+}
+body.marg-theme .modal-header .btn-close { filter: invert(1) grayscale(100%) brightness(200%); }
+
+/* Inputs & Signature Marg Yellow Focus */
+body.marg-theme .form-control,
+body.marg-theme .form-select,
+body.marg-theme .scan-box {
+  border-radius: 0 !important;
+  border: 1px solid #477985 !important;
+  background: #ffffff !important;
+  font-size: 0.79rem !important;
+  min-height: 28px !important;
+  padding: 2px 6px !important;
+  color: #000 !important;
+}
+body.marg-theme .form-control:focus,
+body.marg-theme .form-select:focus,
+body.marg-theme .scan-box:focus {
+  background: var(--marg-focus) !important;
+  color: var(--marg-focus-txt) !important;
+  border: 1.5px solid #003642 !important;
+  box-shadow: none !important;
+  font-weight: 700 !important;
+}
+body.marg-theme .scan-box {
+  border: 1.5px solid #0b5563 !important;
+  background: #fffde7 !important;
+}
+body.marg-theme .form-label {
+  font-size: 0.7rem !important;
+  font-weight: 700 !important;
+  color: #0c4552 !important;
+  text-transform: uppercase;
+}
+body.marg-theme .btn {
+  border-radius: 2px !important;
+  min-height: 28px !important;
+  padding: 3px 9px !important;
+  font-size: 0.76rem !important;
+  font-weight: 700 !important;
+}
+body.marg-theme .btn-primary { background: #0b5563 !important; border-color: #003642 !important; }
+body.marg-theme .btn-primary:hover { background: #003642 !important; color: var(--marg-gold) !important; }
+body.marg-theme .btn-success { background: #0a6e38 !important; border-color: #064d26 !important; }
+
+/* Dense Marg ERP Tables */
+body.marg-theme table.table {
+  font-size: 0.76rem !important;
+  border-color: #6b969e !important;
+}
+body.marg-theme table.table thead th,
+body.marg-theme table.table thead.table-light th {
+  background: var(--marg-thead) !important;
+  color: #ffffff !important;
+  border: 1px solid #08404b !important;
+  font-size: 0.71rem !important;
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  padding: 4px 5px !important;
+  white-space: nowrap;
+}
+body.marg-theme table.table tbody td {
+  padding: 3px 5px !important;
+  border-color: #a9c7c2 !important;
+}
+body.marg-theme table.table tbody tr:nth-child(even) { background: var(--marg-zebra); }
+body.marg-theme table.table tbody tr:hover { background: #e1f2d9 !important; }
+body.marg-theme table.table tbody tr.marg-row-active {
+  background: var(--marg-focus) !important;
+  color: #000 !important;
+  outline: 1.5px solid #003642;
+}
+
+/* Marg Item Search Dropdown Table Look */
+body.marg-theme .search-dropdown {
+  border-radius: 0 !important;
+  border: 2px solid #003642 !important;
+  box-shadow: 4px 4px 0 rgba(0,0,0,0.2) !important;
+  max-height: 290px !important;
+}
+body.marg-theme .search-item {
+  padding: 4px 8px !important;
+  font-size: 0.76rem !important;
+  border-bottom: 1px solid #c9ded9 !important;
+}
+body.marg-theme .search-item.marg-sel-active,
+body.marg-theme .search-item:hover {
+  background: var(--marg-focus) !important;
+  color: #000 !important;
+  font-weight: 700 !important;
+}
+
+/* Sale Bill Marg Title Strip, Prev Balance Badge & Bottom Info Bar */
+.marg-sale-banner {
+  display: none;
+  background: #0b5563;
+  color: #ffeb3b;
+  padding: 4px 8px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  border: 1px solid #003642;
+  margin-bottom: 6px;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+body.marg-theme .marg-sale-banner { display: flex; }
+.marg-prev-bal {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 2px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #dc2626;
+  cursor: pointer;
+}
+.marg-prev-bal.ok { background: #dcfce7; color: #166534; border-color: #16a34a; }
+
+.marg-info-strip {
+  background: #083b46;
+  color: #e6fffb;
+  border: 1.5px solid #00232b;
+  padding: 5px 8px;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.74rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 6px;
+}
+.marg-info-strip .mi-k { color: #ffeb3b; font-weight: 700; }
+.marg-info-strip .mi-bad {
+  background: #dc2626;
+  color: #fff;
+  padding: 1px 6px;
+  font-weight: 700;
+}
+.marg-info-strip .mi-good {
+  background: #0a6e38;
+  color: #fff;
+  padding: 1px 6px;
+  font-weight: 700;
+}
+
+/* Right-Side Quick Shortcut Dock (Desktop >= 1200px) */
+.marg-right-dock {
+  display: none;
+  position: fixed;
+  right: 0;
+  top: 86px;
+  bottom: 36px;
+  width: 120px;
+  background: #e1ece9;
+  border-left: 2px solid #003642;
+  padding: 4px;
+  overflow-y: auto;
+  z-index: 1015;
+  flex-direction: column;
+  gap: 3px;
+}
+@media (min-width: 1200px) {
+  body.marg-theme.marg-dock-open .marg-right-dock { display: flex; }
+}
+.marg-dock-hdr {
+  background: #003642;
+  color: #ffeb3b;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-align: center;
+  padding: 2px;
+  text-transform: uppercase;
+}
+.marg-dock-btn {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #1e5b68;
+  border-left: 4px solid #0b5563;
+  padding: 4px 5px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #0b2d35;
+  text-align: left;
+  cursor: pointer;
+  line-height: 1.18;
+}
+.marg-dock-btn:hover { background: #fff59d; color: #000; }
+.marg-dock-btn .dk { display: block; font-size: 0.61rem; color: #b00020; font-family: Consolas, monospace; }
+
+/* Signature Bottom Function-Key Strip */
+.marg-fn-bar {
+  display: none;
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #002f3a;
+  border-top: 2px solid #ffeb3b;
+  z-index: 1028;
+  padding: 3px 4px;
+  gap: 3px;
+  overflow-x: auto;
+  white-space: nowrap;
+  align-items: center;
+}
+@media (min-width: 768px) {
+  body.marg-theme .marg-fn-bar { display: flex; }
+}
+.marg-fn-key {
+  background: #0b5563;
+  border: 1px solid #358394;
+  color: #fff;
+  font-size: 0.67rem;
+  font-weight: 700;
+  padding: 3px 6px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+.marg-fn-key:hover { background: #fff59d; color: #000; border-color: #000; }
+.marg-fn-key .fk {
+  background: #ffeb3b;
+  color: #002f3a;
+  padding: 0 3px;
+  font-family: Consolas, monospace;
+  font-size: 0.64rem;
+}
+
+/* Login Box Classic Style */
+body.marg-theme #loginScreen .panel-card {
+  border: 2px solid #003642 !important;
+  box-shadow: 6px 6px 0 rgba(0, 54, 66, 0.28) !important;
+}
+
+/* Calculator Grid */
+.marg-calc-display {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 1.45rem;
+  font-weight: 700;
+  background: #e6f4ea;
+  border: 2px solid #003642;
+  color: #000;
+  text-align: right;
+  padding: 6px 10px;
+  word-break: break-all;
+}
+.marg-calc-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+}
+.marg-calc-grid button {
+  padding: 9px 4px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  border: 1px solid #0b5563;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+}
+.marg-calc-grid button:hover { background: #fff59d; }
+.marg-calc-grid button.op { background: #d6ebe6; color: #003642; }
+.marg-calc-grid button.eq { background: #0a6e38; color: #fff; grid-column: span 2; }
+
+/* Print Safety */
+@media print {
+  .marg-menubar,
+  .marg-fn-bar,
+  .marg-right-dock,
+  .marg-info-strip,
+  .marg-sale-banner { display: none !important; }
+}
+
+
+/* ---------- v7.0 SOFTWARE LICENSE, TRIAL & RENEWAL STYLES ---------- */
+.marg-lic-pill {
+  padding: 2px 7px;
+  font-size: 0.69rem;
+  font-weight: 700;
+  border-radius: 2px;
+  border: 1px solid rgba(255,255,255,0.55);
+  cursor: pointer;
+  white-space: nowrap;
+  font-family: Consolas, monospace;
+}
+.marg-lic-pill.trial { background: #fef08a; color: #713f12; border-color: #ca8a04; }
+.marg-lic-pill.paid { background: #dcfce7; color: #14532d; border-color: #16a34a; }
+.marg-lic-pill.warn { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+.marg-lic-pill.expired { background: #dc2626; color: #ffffff; border-color: #ffeb3b; animation: licBlink 1.5s infinite; }
+@keyframes licBlink { 0%,100%{opacity:1;} 50%{opacity:0.72;} }
+
+.marg-lic-banner {
+  background: linear-gradient(90deg, #fff3cd, #ffe082);
+  color: #5c3100;
+  border-bottom: 2px solid #d97706;
+  padding: 6px 12px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.marg-lic-banner.expired {
+  background: #fee2e2;
+  color: #7f1d1d;
+  border-bottom-color: #dc2626;
+}
+
+.marg-lic-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 32, 41, 0.94);
+  z-index: 4000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  overflow-y: auto;
+}
+.marg-lic-card {
+  background: #f5fbf9;
+  border: 3px solid #ffeb3b;
+  max-width: 680px;
+  width: 100%;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+  color: #0b1f24;
+  font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+}
+.marg-lic-card-hdr {
+  background: linear-gradient(180deg, #0c6375, #003642);
+  color: #ffeb3b;
+  padding: 12px 16px;
+  border-bottom: 2px solid #ffeb3b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.marg-lic-price-box {
+  background: #ffffff;
+  border: 1.5px solid #0b5563;
+  padding: 10px 12px;
+}
+.marg-install-id {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: #fff59d;
+  color: #000;
+  border: 1.5px solid #003642;
+  padding: 3px 9px;
+}
+.marg-key-input {
+  font-family: Consolas, "Courier New", monospace !important;
+  font-size: 0.78rem !important;
+  font-weight: 700 !important;
+  background: #fffde7 !important;
+  border: 2px solid #0b5563 !important;
+}
+@media print {
+  .marg-lic-overlay, .marg-lic-banner, .marg-lic-pill { display: none !important; }
+}
+
+
+/* =====================================================================
+ * v7.1 — TALLY ERP 9 / MARG ERP CLASSIC GATEWAY + FULL MOBILE SUPPORT
+ * ===================================================================== */
+
+/* Make classic horizontal menu bar cleanly visible & scrollable on MOBILE too! */
+body.marg-theme .marg-menubar,
+body.tally-theme .marg-menubar {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+body.marg-theme .marg-menu-btn,
+body.tally-theme .marg-menu-btn {
+  padding: 5px 9px !important;
+  font-size: 0.74rem !important;
+}
+/* Make dropdowns fixed on mobile so overflow-x doesn't clip them! */
+@media (max-width: 767px) {
+  .marg-menu-item.open > .marg-dropdown {
+    position: fixed !important;
+    left: 6px !important;
+    right: 6px !important;
+    top: 94px !important;
+    max-height: 62vh;
+    overflow-y: auto;
+    z-index: 2050 !important;
+  }
+  /* Compact mobile F-key shortcut strip right below menu bar */
+  body.marg-theme .marg-fn-bar,
+  body.tally-theme .marg-fn-bar {
+    display: flex !important;
+    bottom: 54px !important; /* sits cleanly above mobile bottom-nav! */
+    padding: 3px 4px !important;
+  }
+  body.marg-theme,
+  body.tally-theme {
+    padding-bottom: 102px !important;
+  }
+  .marg-fy-pill { display: none; }
+}
+
+/* ---------- GATEWAY OF MARG / TALLY SPLIT DASHBOARD ---------- */
+.erp-gateway-wrap {
+  display: none;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+body.marg-theme .erp-gateway-wrap,
+body.tally-theme .erp-gateway-wrap {
+  display: grid;
+}
+@media (max-width: 900px) {
+  .erp-gateway-wrap { grid-template-columns: 1fr; }
+}
+.erp-gw-panel {
+  border: 2px solid #0b5563;
+  background: #f8fcfb;
+  font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+}
+.erp-gw-hdr {
+  background: #004e5e;
+  color: #ffeb3b;
+  font-weight: 700;
+  font-size: 0.78rem;
+  padding: 5px 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #ffeb3b;
+}
+.erp-gw-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.76rem;
+}
+.erp-gw-table td, .erp-gw-table th {
+  padding: 4px 8px;
+  border-bottom: 1px solid #c5dbd6;
+}
+.erp-gw-table tr:nth-child(even) td { background: #edf7f4; }
+.erp-gw-table td.lbl { color: #0c4552; font-weight: 700; width: 48%; }
+.erp-gw-table td.val { font-family: Consolas, monospace; font-weight: 700; text-align: right; color: #0b1f24; }
+.erp-gw-lic-row td { background: #fff8e1 !important; border-top: 1.5px solid #d97706 !important; border-bottom: 1.5px solid #d97706 !important; }
+
+.erp-gw-menu-sec {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #0b5563;
+  background: #dcebe7;
+  padding: 2px 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  border-bottom: 1px solid #b4ccc7;
+}
+.erp-gw-item {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #e2eeeb;
+  background: transparent;
+  padding: 5px 12px;
+  font-size: 0.8rem;
+  text-align: left;
+  color: #0b1f24;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+.erp-gw-item b.hk { color: #b00020; text-decoration: underline; }
+.erp-gw-item .gk {
+  font-size: 0.66rem;
+  font-family: Consolas, monospace;
+  background: #e1ece9;
+  border: 1px solid #8eb1aa;
+  padding: 0 5px;
+  color: #003642;
+}
+.erp-gw-item:hover, .erp-gw-item:focus {
+  background: #fff59d;
+  color: #000;
+  font-weight: 700;
+  outline: none;
+}
+
+/* ---------- TALLY PRIME / TALLY ERP 9 CLASSIC THEME ---------- */
+body.tally-theme {
+  --marg-hdr: #1b4f72;
+  --marg-hdr-dark: #10324a;
+  --marg-bar: #d9eaf2;
+  --marg-canvas: #f0f6fa;
+  --marg-panel: #ffffff;
+  --marg-border: #2c6e91;
+  --marg-thead: #1b4f72;
+  --marg-zebra: #f2f8fb;
+  --marg-focus: #ffd54f;
+  --marg-focus-txt: #000000;
+  --marg-gold: #ffffff;
+  background: #e6f0f5 !important;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif !important;
+  font-size: 13px !important;
+  color: #0d2230 !important;
+  padding-bottom: 108px !important;
+}
+body.tally-theme .topbar {
+  background: #1b4f72 !important;
+  border-bottom: 3px solid #64b5f6 !important;
+  padding: 5px 10px !important;
+  box-shadow: none !important;
+}
+body.tally-theme #topShopName { color: #ffeb3b !important; text-transform: uppercase; letter-spacing: 0.3px; }
+body.tally-theme .top-btn { border-radius: 2px !important; min-height: 26px !important; padding: 2px 7px !important; font-size: 0.72rem !important; font-weight: 700 !important; }
+body.tally-theme .marg-menubar { background: #d6e7f0 !important; border-bottom: 1.5px solid #1b4f72 !important; }
+body.tally-theme .marg-menu-btn { color: #10324a !important; }
+body.tally-theme .marg-menu-btn:hover, body.tally-theme .marg-menu-item.open > .marg-menu-btn { background: #1b4f72 !important; color: #ffeb3b !important; }
+body.tally-theme .marg-dropdown { border-color: #1b4f72 !important; }
+body.tally-theme .marg-dd-item:hover { background: #ffe082 !important; }
+body.tally-theme .erp-gw-panel { border-color: #1b4f72 !important; background: #fbfdff !important; }
+body.tally-theme .erp-gw-hdr { background: #2c6e91 !important; color: #fff !important; border-bottom: 2px solid #ffd54f !important; }
+body.tally-theme .erp-gw-menu-sec { background: #d6e7f0 !important; color: #10324a !important; }
+body.tally-theme .erp-gw-item:hover { background: #ffd54f !important; color: #000 !important; }
+body.tally-theme .erp-gw-item b.hk { color: #1565c0 !important; }
+body.tally-theme .panel-card, body.tally-theme .stat-card, body.tally-theme .modal-content {
+  border-radius: 2px !important; border: 1.5px solid #2c6e91 !important; box-shadow: none !important;
+}
+body.tally-theme .modal-header { background: #1b4f72 !important; color: #fff !important; border-radius: 0 !important; }
+body.tally-theme .modal-header .btn-close { filter: invert(1) grayscale(100%) brightness(200%); }
+body.tally-theme .form-control, body.tally-theme .form-select, body.tally-theme .scan-box {
+  border-radius: 0 !important; border: 1px solid #4d7b96 !important; min-height: 28px !important; padding: 2px 6px !important; font-size: 0.79rem !important;
+}
+body.tally-theme .form-control:focus, body.tally-theme .form-select:focus, body.tally-theme .scan-box:focus {
+  background: #fff3b0 !important; border: 1.5px solid #10324a !important; box-shadow: none !important; font-weight: 700 !important;
+}
+body.tally-theme table.table thead th, body.tally-theme table.table thead.table-light th {
+  background: #1b4f72 !important; color: #fff !important; border: 1px solid #10324a !important; font-size: 0.71rem !important; padding: 4px 5px !important;
+}
+body.tally-theme .marg-right-dock { background: #ddebf2 !important; border-left: 2px solid #1b4f72 !important; }
+body.tally-theme .marg-dock-hdr { background: #1b4f72 !important; color: #ffd54f !important; }
+body.tally-theme .marg-dock-btn { border-color: #2c6e91 !important; border-left: 4px solid #1b4f72 !important; }
+body.tally-theme .marg-dock-btn:hover { background: #ffd54f !important; }
+body.tally-theme .marg-fn-bar { background: #10324a !important; border-top: 2px solid #64b5f6 !important; }
+body.tally-theme .marg-fn-key { background: #1b4f72 !important; border-color: #4d8ab0 !important; }
+body.tally-theme .marg-fn-key .fk { background: #ffd54f !important; color: #10324a !important; }
+body.tally-theme .marg-sale-banner { display: flex !important; background: #2c6e91 !important; color: #fff !important; border-color: #10324a !important; }
+body.tally-theme .btn { border-radius: 2px !important; min-height: 28px !important; padding: 3px 9px !important; font-size: 0.76rem !important; font-weight: 700 !important; }
+body.tally-theme .desk-nav-wrap { border-radius: 0 !important; border: 1px solid #2c6e91 !important; background: #e6f2f8 !important; box-shadow: none !important; }
+body.tally-theme .desk-nav-wrap .nav-link { border-radius: 2px !important; padding: 3px 8px !important; font-size: 0.73rem !important; background: #fff; border: 1px solid #96bdd4; color: #10324a; }
+body.tally-theme .desk-nav-wrap .nav-link.active { background: #1b4f72 !important; color: #ffd54f !important; }
+body.tally-theme .bottom-nav { background: #10324a !important; border-top: 2px solid #64b5f6 !important; }
+body.tally-theme .bottom-nav button { color: #dcebf5 !important; }
+body.tally-theme .bottom-nav button.active { background: #1b4f72 !important; color: #ffd54f !important; border-top: 3px solid #ffd54f !important; }
+
+/* Make mobile bottom nav match Marg Classic too! */
+body.marg-theme .bottom-nav { background: #003642 !important; border-top: 2px solid #ffeb3b !important; }
+body.marg-theme .bottom-nav button { color: #d6ebe6 !important; }
+body.marg-theme .bottom-nav button.active { background: #0b5563 !important; color: #ffeb3b !important; border-top: 3px solid #ffeb3b !important; }
+
+/* Desktop right dock spacing for Tally too */
+body.tally-theme #mainApp .container { max-width: 100% !important; padding: 8px 10px !important; }
+@media (min-width: 1200px) {
+  body.tally-theme.marg-dock-open .marg-right-dock { display: flex !important; }
+  body.tally-theme.marg-dock-open #mainApp .container { padding-right: 132px !important; }
+}
+@media (min-width: 768px) {
+  body.tally-theme .marg-fn-bar { display: flex !important; }
+}
+@media print {
+  .erp-gateway-wrap { display: none !important; }
+}
+
+/* Inline License Box inside Admin Panel */
+.lic-inline-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.lic-inline-box { border: 1.5px solid #0b5563; background: #f5fbf9; padding: 10px; }
+
+/* ---------- v7.2 LICENSE CHOICE CARD ---------- */
+.lic-choice-card {
+  border: 2px solid #d97706;
+  background: linear-gradient(135deg, #fffbeb, #fef3c7);
+  padding: 10px 12px;
+  border-radius: 4px;
+}
